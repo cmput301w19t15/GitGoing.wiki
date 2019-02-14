@@ -1,1 +1,1 @@
-asdfa
+This page contains all the terms used in this project
