@@ -1,2 +1,2 @@
 - [Glossary](./Glossary)
-- [Use Case Stories](./Use Case Stories)
+- [Use Case Stories](./Use-Case-Stories)
