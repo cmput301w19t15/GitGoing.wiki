@@ -109,18 +109,25 @@ As a borrower, I want to rate other users on their lending
 US 10.02.01		R 3				PP5
 As a borrower, I want to view current ratings on lenders
 	:so borrowers can know which lenders are to be trusted 
-US 10.03.01		R 1				PP5
+US 10.03.01        R 2                PP5
+As a borrower, I want to be able to rate books on their condition
+    :so other borrowers can know if a book is in good or poor condition
+US 10.04.01        R 2                PP5
+As a borrower, I want to view current ratings on books
+    :so borrowers can know which books are in good shape
+
+US 10.05.01		R 1				PP5
 As a user, I want to view my own rating 
 	:so users can know if they need to improve on their trustworthiness 
-US 10.04.01		R 3				PP5
+US 10.06.01		R 3				PP5
 As a lender, I want to rate other users on their borrowing
 	:so other lenders can know which borrowers are to be trusted 
-US 10.02.01		R 2				PP5
+US 10.07.01		R 2				PP5
 As a lender, I want to view current ratings on borrowing
 	:so lenders can know which borrowers are to be trusted 
 
 *Notes:*
-52 project points for part 4 	48 project points for part 5
+52 project points for part 4 	52 project points for part 5
 Because there is less time for project part 4 we will assess later if this amount is reasonable or if we should cut back on our estimates.
 Yellow Highlighted parts are to be done in Project Part 4
 Green Highlighted parts are to be done in Project Part 5
