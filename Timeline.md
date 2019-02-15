@@ -1,49 +1,96 @@
-*No use case can be considered done until it has been fully implemented and adequately tested.
+*No use case can be considered done until it has been fully implemented and adequately tested*
+Numbers inside each week can be done in different orders so that more than one person can work on a task at a time
 ***Parts needed done before Project Part 4 - March 11th***
-The workload by project points is skewed towards the end the work term but that is because of Project Part 3 being due on February 25th and we expect work to go faster once everything is set up
-Before February 23nd
-    1. US 02.01.01
-    2. US 01.01.01
-Before March 2nd 
-    1. US 01.03.01
-    2. US 01.04.01
-    3. US 01.06.01
-    4. US 01.07.01
-    5. US 03.01.01
-    6. US 03.02.01
-Before March 9th
-    1. US 04.01.01
-    2. US 04.04.01
-    3. US 05.01.01
-    4. US 05.04.01
-    5. US 06.01.01
-    6. US 06.02.01
-    7. US 06.03.01
-    8. US 07.01.01
-    9. US 07.02.01
+The workload by project points is skewed towards the end the work term but that is because of Project Part 3 being due on February 25th and we expect work to go faster once everything is set up  
+
+Before February 23nd  
+
+    1. US 02.01.01  
+
+    2. US 01.01.01  
+
+Before March 2nd   
+
+    1. US 01.03.01  
+
+    2. US 01.04.01  
+
+    3. US 01.06.01  
+
+    4. US 01.07.01  
+
+    5. US 03.01.01  
+
+    6. US 03.02.01  
+
+Before March 9th  
+
+    1. US 04.01.01  
+
+    2. US 04.04.01  
+
+    3. US 05.01.01  
+
+    4. US 05.04.01  
+
+    5. US 06.01.01  
+
+    6. US 06.02.01  
+
+    7. US 06.03.01  
+
+    8. US 07.01.01  
+
+    9. US 07.02.01  
+
 ***Parts needed done before Project Part 5 - April 1st***
-The first week has the most new technologies introduced (scanning, maps, pictures) so there is time is more time to work on them in case problems arise.
-Before March 16th 
-    1. US 01.02.01   
-    2. US 01.02.01
-    3. US 08.01.01
-    4. US 08.02.01
-    5. US 08.03.01
-    6. US 09.01.01
-    7. US 09.02.01
-Before March 23rd
-    1. US 01.05.01
-    2. US 02.02.01
-    3. US 02.03.01
-    4. US 04.02.01
-    5. US 04.03.01
-    6. US 05.02.01
-    7. US 05.03.01
-Before March 30th
-    1. US 10.01.01        
-    2. US 10.02.01    
-    3. US 10.03.01        
-    4. US 10.04.01        
+The first week has the most new technologies introduced (scanning, maps, pictures) so there is time is more time to work on them in case problems arise.  
+
+Before March 16th   
+
+    1. US 01.02.01     
+
+    2. US 01.02.01  
+
+    3. US 08.01.01  
+
+    4. US 08.02.01  
+
+    5. US 08.03.01  
+
+    6. US 09.01.01  
+
+    7. US 09.02.01  
+
+Before March 23rd  
+
+    1. US 01.05.01  
+
+    2. US 02.02.01  
+
+    3. US 02.03.01  
+
+    4. US 04.02.01  
+
+    5. US 04.03.01  
+
+    6. US 05.02.01  
+
+    7. US 05.03.01  
+
+Before March 30th  
+
+    1. US 10.01.01   
+       
+    2. US 10.02.01     
+ 
+    3. US 10.03.01       
+   
+    4. US 10.04.01         
+ 
     5. US 10.05.01        
-    6. US 10.06.01        
-    7. US 10.07.01    
+ 
+    6. US 10.06.01  
+      
+    7. US 10.07.01  
+  
