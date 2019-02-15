@@ -6,3 +6,8 @@ Yelp's rating and review system inspired us, our app will have a rating system f
 
 ### Craigslist: https://edmonton.craigslist.org/
 Craigslist is similar to kijiji, its catagorized searching system and renting/buying system is similiar to ours.
+
+### Firebase Setup: https://firebase.google.com/docs/android/setup
+This article helps up to set up firebase, which will store all the users/books' info.
+
+### 
