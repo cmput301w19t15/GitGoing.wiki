@@ -1,6 +1,6 @@
 - [Glossary](./Glossary)
 - [Use Case Stories](./Use-Case-Stories)
-- [UI Mock-ups](./Mock-Ups)
+- [UI Mock-ups](./UI-Mock-Ups)
 - [Storyboard](./Story-Board)
 - ["Wow" Feature Use Case](./%22Wow%22-Feature-Use-Case)
 - [Open Source License](./Open-Source-License)
