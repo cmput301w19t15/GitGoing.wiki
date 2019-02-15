@@ -1,88 +1,87 @@
 *Books*
 US 01.01.01				 R 2				PP4
-As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN). Done      
+As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).      
 :so owner can see what they added, and keep track of what’s added
 US 01.02.01				R 4				PP5
-As an owner, I want the book description by scanning it off the book (at least the ISBN).  Done
+As an owner, I want the book description by scanning it off the book (at least the ISBN). 
 	:for ease of adding
 US 01.03.01				R 2				PP4
-As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed. Done 
+As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed.
 	:so lenders will know which books they can borrow or request to borrow
 US 01.04.01				R 3				PP4* 
-As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers. Done
+As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers. 
 	:so user has status on book, and knows where they are
 US 01.05.01				R 1				PP5
-As an owner, I want to view a list of all my books, filtered by status. Done
+As an owner, I want to view a list of all my books, filtered by status. 
 	:same as above
 US 01.06.01				R 2				PP4
-As an owner, I want to view and edit a book description in my books. Done
+As an owner, I want to view and edit a book description in my books. 
 	:so owners can communicate what kind of book they have
 US 01.07.01				R 1				PP4
-As an owner, I want to delete a book in my books. Done
+As an owner, I want to delete a book in my books. 
 	:so owners can remove a book that will not be available for borrowing anymore
 User profile
 US 02.01.01				R 4				PP4
-As an owner or borrower, I want a profile with a unique username and my contact information. Done
+As an owner or borrower, I want a profile with a unique username and my contact information. 
 	:organizers seperate users
 US 02.02.01				R 2				PP5
-As an owner or borrower, I want to edit the contact information in my profile. Done
+As an owner or borrower, I want to edit the contact information in my profile.
 	:so users can communicate how to contact them 
 US 02.03.01				R 3				PP5
-As an owner or borrower, I want to retrieve and show the profile of a presented username. Done
+As an owner or borrower, I want to retrieve and show the profile of a presented username. 
 	:so owner and borrower can view contacts of each other
 
 *Searching*
 US 03.01.01			R 5				PP4
-As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords. Done	
+As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords. 	
 	:allows borrower to find books they want
 US 03.02.01			R 3				PP4
-As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status. Done
+As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status. 
 	:allows borrower to see them
 Requesting
 US 04.01.01			R 4				PP4
-As a borrower, I want to request a book that is not currently accepted or borrowed. Done
+As a borrower, I want to request a book that is not currently accepted or borrowed. 
 	:allows borrower to send request if possible
 US 04.02.01			R 3				PP5
-As a borrower, I want to view a list of books I have requested, each book with its description, and owner username. Done
+As a borrower, I want to view a list of books I have requested, each book with its description, and owner username. 
 	:allows borrower to check requests already made
 US 04.03.01			R 3				PP5
-As an owner, I want to be notified of a request. Done
+As an owner, I want to be notified of a request. 
 	:owner knows if borrower wants book in a timely manner
 US 04.04.01			R 4				PP4
-As an owner, I want to view all the requests on one of my books. Done
+As an owner, I want to view all the requests on one of my books. 
 	:owner sees status of requests
 
 *Accepting*
 US 05.01.01			R 3				PP4
-As an owner, I want to accept a request on one of my books. (Any other requests are declined.) Done
+As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
 	:prevents owner from accepting multiple requests on one book
 US 05.02.01			R 1				PP5
-As an owner, I want to decline a request on one of my books. Done
+As an owner, I want to decline a request on one of my books. 
 	:tells borrower to look elsewhere
 US 05.03.01			R 3				PP5
-As a borrower, I want to be notified of an accepted request. Done
+As a borrower, I want to be notified of an accepted request. 
 	:borrower knows they can borrow book
 US 05.04.01			R 3				PP4
-As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. Done
+As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. 
 	:let’s borrower see status of all requests accepted
 
 *Borrowing*
 US 06.01.01		R 3				PP4
-As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed. Done
+As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
 	:allows owner to lend book and easily adding that its lent to the system
 US 06.02.01		R 4				PP4
-As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it. Done
+As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it. 
 	:allows borrower to keep track of books borrowed
 US 06.03.01		R 3				PP4
-As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. Done
+As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. 
 	:so borrowers can keep track of which books they have borrowed and from whom 
 
 *Returning*
 US 07.01.01		R 3				PP4
-As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available. Done
-	:so borrowers can verify that they have returned the book
+As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.	:so borrowers can verify that they have returned the book
 US 07.02.01		R 3				PP4	
-As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available. Done?
+As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available. 
 	:so owners can verify that the book has been returned and communicate to future borrowers that this book is available for borrowing 
 Photographs
 US 08.01.01		R 3				PP5
