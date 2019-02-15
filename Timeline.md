@@ -1,5 +1,7 @@
 *No use case can be considered done until it has been fully implemented and adequately tested*
-Numbers inside each week can be done in different orders so that more than one person can work on a task at a time
+Numbers inside each week can be done in different orders so that more than one person can work on a task at a time  
+
+
 ***Parts needed done before Project Part 4 - March 11th***
 The workload by project points is skewed towards the end the work term but that is because of Project Part 3 being due on February 25th and we expect work to go faster once everything is set up  
 
