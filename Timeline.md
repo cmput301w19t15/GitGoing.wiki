@@ -1,4 +1,7 @@
-*No use case can be considered done until it has been fully implemented and adequately tested*
+***No use case can be considered done until it has been fully implemented and adequately tested***
+
+ (This means each US includes writing and passing all tests, as well as being checked over by at least one other member)
+
 Numbers inside each week can be done in different orders so that more than one person can work on a task at a time  
 
 
