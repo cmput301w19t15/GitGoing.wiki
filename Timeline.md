@@ -23,7 +23,7 @@ Before March 2nd
 
     5. US 03.01.01  everyone
 
-    6. US 03.02.01  jds1/sjodin
+    6. US 03.02.01  jds1/sjodin/tpham3
 
 Before March 9th  
 
