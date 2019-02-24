@@ -7,23 +7,23 @@ The workload by project points is skewed towards the end the work term but that 
 
 Before February 23nd  
 
-    1. US 02.01.01  
+    1. US 02.01.01  anjesh/ydong
 
-    2. US 01.01.01  
+    2. US 01.01.01  tpham3
 
 Before March 2nd   
 
-    1. US 01.03.01  
+    1. US 01.03.01  eisha
 
-    2. US 01.04.01  
+    2. US 01.04.01  ydong/js1
 
-    3. US 01.06.01  
+    3. US 01.06.01  sjodin
 
-    4. US 01.07.01  
+    4. US 01.07.01  jds1
 
-    5. US 03.01.01  
+    5. US 03.01.01  everyone
 
-    6. US 03.02.01  
+    6. US 03.02.01  jds1/sjodin
 
 Before March 9th  
 
