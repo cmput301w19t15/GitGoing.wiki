@@ -25,7 +25,7 @@ Before March 2nd
 
     6. US 03.02.01  jds1/sjodin/tpham3
 
-Before March 9th  
+Before March 8th  
 
     1. US 04.01.01  
 
@@ -44,6 +44,11 @@ Before March 9th
     8. US 07.01.01  
 
     9. US 07.02.01  
+
+Before March 11th 
+
+Integrate all use cases together (Most should already be put together) and test the final product to make sure there is no conflicts. Every Use case should be done before this stage. Polish further if time allows.
+
 
 ***Parts needed done before Project Part 5 - April 1st***
 The first week has the most new technologies introduced (scanning, maps, pictures) so there is time is more time to work on them in case problems arise.  
@@ -64,7 +69,7 @@ Before March 16th
 
     7. US 09.02.01  
 
-Before March 23rd  
+Before March 22nd  
 
     1. US 01.05.01  
 
@@ -80,7 +85,7 @@ Before March 23rd
 
     7. US 05.03.01  
 
-Before March 30th  
+Before March 28th  
 
     1. US 10.01.01   
        
@@ -95,4 +100,8 @@ Before March 30th
     6. US 10.06.01  
       
     7. US 10.07.01  
+
+Before April 1st
+
+Integrate all use cases together (Most should already be put together) and test the final product to make sure there is no conflicts. Every Use case should be done before this stage. App should be polished as it is developed at this stage but any further polishing can be done here if time allows.
   
