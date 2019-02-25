@@ -7,3 +7,4 @@
 - [Informational References and Links](./Informational-References)
 - [Timeline](./Timeline)
 - [UML Diagram](./UML-Diagram)
+- [UML Diagram Test](./https://github.com/cmput301w19t15/GitGoing/blob/master/UML%20PP3.pdf)
