@@ -6,3 +6,4 @@
 - [Open Source License](./Open-Source-License)
 - [Informational References and Links](./Informational-References)
 - [Timeline](./Timeline)
+- [UML Diagram](./UML-Diagram)
