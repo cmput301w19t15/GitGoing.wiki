@@ -12,7 +12,7 @@ Before February 23nd
 
     1. US 02.01.01  anjesh/ydong/sjodin
 
-    2. US 01.01.01  tpham3
+    2. US 01.01.01  tpham3/eisha
 
 Before March 2nd   
 
