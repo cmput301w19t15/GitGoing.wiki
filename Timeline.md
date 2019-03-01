@@ -11,22 +11,30 @@ The workload by project points is skewed towards the end the work term but that 
 Before February 23nd  
 
     1. US 02.01.01  anjesh/ydong/sjodin
+    As an owner or borrower, I want a profile with a unique username and my contact information.
 
     2. US 01.01.01  tpham3/eisha
+    As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
 
 Before March 2nd   
 
     1. US 01.03.01  eisha
+    As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed.
 
     2. US 01.04.01  ydong/anjesh
+    As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
 
     3. US 01.06.01  sjodin
+    As an owner, I want to view and edit a book description in my books. :so owners can communicate what kind of book they have
 
     4. US 01.07.01  jds1
+    As an owner, I want to delete a book in my books. :so owners can remove a book that will not be available for borrowing anymore
 
     5. US 03.01.01  everyone
+    As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords. :allows borrower to find books they want
 
     6. US 03.02.01  jds1/sjodin/tpham3
+    As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status. :allows borrower to see them
 
 Before March 8th  
 
