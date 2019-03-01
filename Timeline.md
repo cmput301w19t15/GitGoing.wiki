@@ -38,23 +38,23 @@ Before March 2nd
 
 Before March 8th  
 
-    1. US 04.01.01  
+    1. US 04.01.01  tpham3/anjesh
 
-    2. US 04.04.01  
+    2. US 04.04.01  ydong/sjodin
 
-    3. US 05.01.01  
+    3. US 05.01.01  jds1
 
-    4. US 05.04.01  
+    4. US 05.04.01  tpham3
 
-    5. US 06.01.01  
+    5. US 06.01.01  eisha
 
-    6. US 06.02.01  
+    6. US 06.02.01  ydong/jds1
 
-    7. US 06.03.01  
+    7. US 06.03.01  anjesh
 
-    8. US 07.01.01  
+    8. US 07.01.01  sjodin
 
-    9. US 07.02.01  
+    9. US 07.02.01  eisha
 
 Before March 11th 
 
