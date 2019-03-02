@@ -39,22 +39,32 @@ Before March 2nd
 Before March 8th  
 
     1. US 04.01.01  tpham3/anjesh
+    As a borrower, I want to request a book that is not currently accepted or borrowed.
 
     2. US 04.04.01  ydong/sjodin
+    As an owner, I want to view all the requests on one of my books. 
 
     3. US 05.01.01  jds1
+    As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
 
     4. US 05.04.01  tpham3
+    As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. 
 
     5. US 06.01.01  eisha
+    As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
 
     6. US 06.02.01  ydong/jds1
+    As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it. 
 
     7. US 06.03.01  anjesh
+    As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.
+
 
     8. US 07.01.01  sjodin
+    As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
 
     9. US 07.02.01  eisha
+    As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
 
 Before March 11th 
 
