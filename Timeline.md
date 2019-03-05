@@ -8,7 +8,7 @@ Numbers inside each week can be done in different orders so that more than one p
 ***Parts needed done before Project Part 4 - March 11th***
 The workload by project points is skewed towards the end the work term but that is because of Project Part 3 being due on February 25th and we expect work to go faster once everything is set up  
 
-Before February 23nd  
+Before February 23rd  
 
     1. US 02.01.01  anjesh/ydong/sjodin
     As an owner or borrower, I want a profile with a unique username and my contact information.
