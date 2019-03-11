@@ -41,29 +41,29 @@ Before March 8th
     1. US 04.01.01  jds1/tpham3
     As a borrower, I want to request a book that is not currently accepted or borrowed.
 
-    2. US 04.04.01  -- moved to part 5
-    As an owner, I want to view all the requests on one of my books. 
+    2. US 02.02.01  anjesh/sdj
+    As an owner or borrower, I want to edit the contact information in my profile.:so users can communicate how to contact them
 
-    3. US 05.01.01  -- moved to part 5
-    As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
+    3. US 02.03.01 someone(need to update)
+    As an owner or borrower, I want to retrieve and show the profile of a presented username. :so owner and borrower can view contacts of each other
 
-    4. US 05.04.01  jds1/sjodin
+    4. US 04.02.01  jds1
+    As a borrower, I want to view a list of books I have requested, each book with its description, and owner username. :allows borrower to check requests already made
+
+    5. US 05.04.01  jds1/sjodin
     As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. 
-
-    5. US 06.01.01  -- moved to part 5
-    As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
 
     6. US 06.02.01  ydong/jds1
     As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it. 
 
     7. US 06.03.01  eisha/anjesh
     As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.
-
-    8. US 07.01.01  -- moved to part 5
-    As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
-
-    9. US 07.02.01  -- moved to part 5
-    As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
+	
+    8. US 08.01.01  -- moved to part 4 - ydong
+    As an owner, I want to optionally attach a photograph to a book of mine.:so owners can choose to show what their books look like
+	
+    9. US 08.03.01  -- moved to part 4 - everyone
+    As an owner or borrower, I want to view any attached photograph for a book.:so users can see what the book looks like
 
 Before March 11th 
 
@@ -81,43 +81,43 @@ Before March 16th
     2. US 01.02.01  
     As an owner, I want the book description by scanning it off the book (at least the ISBN). :for ease of adding
 
-    3. US 08.01.01  -- moved to part 4 - ydong
-    As an owner, I want to optionally attach a photograph to a book of mine.:so owners can choose to show what their books look like
-
-    4. US 08.02.01  
+    3. US 08.02.01  
     As an owner, I want to delete any attached photograph for a book of mine.:so owners can choose not to show what the book looks like anymore
 
-    5. US 08.03.01  -- moved to part 4 - everyone
-    As an owner or borrower, I want to view any attached photograph for a book.:so users can see what the book looks like
-
-    6. US 09.01.01  
+    4. US 09.01.01  
     As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.:so owners can communicate to borrowers about where to retrieve the book
 
-    7. US 09.02.01  
+    5. US 09.02.01  
     As a borrower, I want to view the geo location of where to receive a book I will be borrowing.:so borrowers can know where to retrieve the book they will be borrowing
 
+    6. US 07.01.01  -- moved to part 5
+    As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
+
+    7. US 07.02.01  -- moved to part 5
+    As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
+	
 Before March 22nd  
 
     1. US 01.05.01  
     As an owner, I want to view a list of all my books, filtered by status. :same as above
 
-    2. US 02.02.01  -- moved to part 4 anjesh/sdj
-    As an owner or borrower, I want to edit the contact information in my profile.:so users can communicate how to contact them
-
-    3. US 02.03.01  -- moved to part 4 - someone(need to update)
-    As an owner or borrower, I want to retrieve and show the profile of a presented username. :so owner and borrower can view contacts of each other
-
-    4. US 04.02.01  -- moved to part 4 - jds1
-    As a borrower, I want to view a list of books I have requested, each book with its description, and owner username. :allows borrower to check requests already made
-
-    5. US 04.03.01  
+    2. US 04.03.01  
     As an owner, I want to be notified of a request. :owner knows if borrower wants book in a timely manner
 
-    6. US 05.02.01  
+    3. US 05.02.01  
     As an owner, I want to decline a request on one of my books. :tells borrower to look elsewhere
 
-    7. US 05.03.01  
+    4. US 05.03.01  
     As a borrower, I want to be notified of an accepted request. :borrower knows they can borrow book
+	
+    5. US 04.04.01  -- moved to part 5
+    As an owner, I want to view all the requests on one of my books. 
+
+    6. US 05.01.01  -- moved to part 5
+    As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
+	
+    7. US 06.01.01  -- moved to part 5
+    As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
 
 Before March 28th  
 
