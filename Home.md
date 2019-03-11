@@ -7,4 +7,5 @@
 - [Informational References and Links](./Informational-References)
 - [Timeline](./Timeline)
 - [UML Diagram](./UML-Diagram)
+- [ReUse statements](./ReUse statements)
 
