@@ -1,7 +1,5 @@
 ***No use case can be considered done until it has been fully implemented and adequately tested***
 
-* = Completed
-
  (This means each US includes writing and passing all tests, as well as being checked over by at least one other member)
 
 Numbers inside each week can be done in different orders so that more than one person can work on a task at a time  
@@ -13,47 +11,47 @@ The workload by project points is skewed towards the end the work term but that 
 Before February 23rd
 
     
-    1. US 02.01.01  anjesh/ydong/sjodin *
+    1. US 02.01.01  anjesh/ydong/sjodin DONE
     As an owner or borrower, I want a profile with a unique username and my contact information.
 
-    2. US 01.01.01  tpham3/eisha *
+    2. US 01.01.01  tpham3/eisha DONE
     As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
 
 Before March 2nd   
 
-    1. US 01.03.01  eisha/anjesh *
+    1. US 01.03.01  eisha/anjesh DONE
     As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed.
 
-    2. US 01.04.01  everyone *
+    2. US 01.04.01  everyone DONE
     As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
 
-    3. US 01.06.01  anjesh/tpham3 *
+    3. US 01.06.01  anjesh/tpham3 DONE
     As an owner, I want to view and edit a book description in my books. :so owners can communicate what kind of book they have
 
-    4. US 01.07.01  anjesh *
+    4. US 01.07.01  anjesh DONE
     As an owner, I want to delete a book in my books. :so owners can remove a book that will not be available for borrowing anymore
 
-    5. US 03.01.01  jds1/eisha *
+    5. US 03.01.01  jds1/eisha DONE
     As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords. :allows borrower to find books they want
 
-    6. US 03.02.01  jds1/eisha *
+    6. US 03.02.01  jds1/eisha DONE
     As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status. :allows borrower to see them
 
 Before March 8th  
 
-    1. US 04.01.01  jds1/tpham3 *
+    1. US 04.01.01  jds1/tpham3 DONE
     As a borrower, I want to request a book that is not currently accepted or borrowed.
 
-    2. US 02.02.01  anjesh/sdj *
+    2. US 02.02.01  anjesh/sdj DONE
     As an owner or borrower, I want to edit the contact information in my profile.:so users can communicate how to contact them
 
     3. US 02.03.01 someone(need to update)
     As an owner or borrower, I want to retrieve and show the profile of a presented username. :so owner and borrower can view contacts of each other
 
-    4. US 04.02.01  jds1 *
+    4. US 04.02.01  jds1 DONE
     As a borrower, I want to view a list of books I have requested, each book with its description, and owner username. :allows borrower to check requests already made
 
-    5. US 05.04.01  jds1/sjodin *
+    5. US 05.04.01  jds1/sjodin DONE
     As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. 
 
     6. US 06.02.01  ydong/jds1
@@ -62,10 +60,10 @@ Before March 8th
     7. US 06.03.01  eisha/anjesh 
     As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.
 	
-    8. US 08.01.01  -- moved to part 4 - ydong *
+    8. US 08.01.01  -- moved to part 4 - ydong DONE
     As an owner, I want to optionally attach a photograph to a book of mine.:so owners can choose to show what their books look like
 	
-    9. US 08.03.01  -- moved to part 4 - everyone *
+    9. US 08.03.01  -- moved to part 4 - everyone DONE
     As an owner or borrower, I want to view any attached photograph for a book.:so users can see what the book looks like
 
 Before March 11th 
