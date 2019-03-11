@@ -45,7 +45,7 @@ Before March 8th
     2. US 02.02.01  anjesh/sdj DONE
     As an owner or borrower, I want to edit the contact information in my profile.:so users can communicate how to contact them
 
-    3. US 02.03.01 someone(need to update)
+    3. US 02.03.01 someone(need to update) DONE
     As an owner or borrower, I want to retrieve and show the profile of a presented username. :so owner and borrower can view contacts of each other
 
     4. US 04.02.01  jds1 DONE
@@ -54,16 +54,13 @@ Before March 8th
     5. US 05.04.01  jds1/sjodin DONE
     As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. 
 
-    6. US 06.02.01  ydong/jds1
+    6. US 06.02.01  ydong/jds1 DONE
     As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it. 
-
-    7. US 06.03.01  eisha/anjesh 
-    As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.
 	
-    8. US 08.01.01  -- moved to part 4 - ydong DONE
+    7. US 08.01.01  -- moved to part 4 - ydong DONE
     As an owner, I want to optionally attach a photograph to a book of mine.:so owners can choose to show what their books look like
 	
-    9. US 08.03.01  -- moved to part 4 - everyone DONE
+    8. US 08.03.01  -- moved to part 4 - everyone DONE
     As an owner or borrower, I want to view any attached photograph for a book.:so users can see what the book looks like
 
 Before March 11th 
@@ -116,6 +113,9 @@ Before March 22nd
 	
     7. US 06.01.01  -- moved to part 5
     As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
+
+    8. US 06.03.01  eisha/anjesh -- moved to part 5
+    As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.
 
 Before March 28th  
 
