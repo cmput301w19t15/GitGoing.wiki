@@ -18,52 +18,51 @@ Before February 23rd
 
 Before March 2nd   
 
-    1. US 01.03.01  eisha
+    1. US 01.03.01  eisha/anjesh
     As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed.
 
-    2. US 01.04.01  ydong/anjesh
+    2. US 01.04.01  everyone
     As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
 
-    3. US 01.06.01  sjodin
+    3. US 01.06.01  anjesh
     As an owner, I want to view and edit a book description in my books. :so owners can communicate what kind of book they have
 
-    4. US 01.07.01  jds1
+    4. US 01.07.01  anjesh
     As an owner, I want to delete a book in my books. :so owners can remove a book that will not be available for borrowing anymore
 
-    5. US 03.01.01  everyone
+    5. US 03.01.01  jds1/eisha
     As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords. :allows borrower to find books they want
 
-    6. US 03.02.01  jds1/sjodin/tpham3
+    6. US 03.02.01  jds1/eisha
     As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status. :allows borrower to see them
 
 Before March 8th  
 
-    1. US 04.01.01  tpham3/anjesh
+    1. US 04.01.01  jds1/tpham3
     As a borrower, I want to request a book that is not currently accepted or borrowed.
 
-    2. US 04.04.01  ydong/sjodin
+    2. US 04.04.01  -- moved to part 5
     As an owner, I want to view all the requests on one of my books. 
 
-    3. US 05.01.01  jds1
+    3. US 05.01.01  -- moved to part 5
     As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
 
-    4. US 05.04.01  tpham3
+    4. US 05.04.01  jds1/sjodin
     As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. 
 
-    5. US 06.01.01  eisha
+    5. US 06.01.01  -- moved to part 5
     As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
 
     6. US 06.02.01  ydong/jds1
     As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it. 
 
-    7. US 06.03.01  anjesh
+    7. US 06.03.01  eisha/anjesh
     As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.
 
-
-    8. US 07.01.01  sjodin
+    8. US 07.01.01  -- moved to part 5
     As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
 
-    9. US 07.02.01  eisha
+    9. US 07.02.01  -- moved to part 5
     As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
 
 Before March 11th 
@@ -77,34 +76,47 @@ The first week has the most new technologies introduced (scanning, maps, picture
 Before March 16th   
 
     1. US 01.02.01     
+    As an owner, I want the book description by scanning it off the book (at least the ISBN). :for ease of adding
 
     2. US 01.02.01  
+    As an owner, I want the book description by scanning it off the book (at least the ISBN). :for ease of adding
 
     3. US 08.01.01  
+    As an owner, I want to optionally attach a photograph to a book of mine.:so owners can choose to show what their books look like
 
     4. US 08.02.01  
+    As an owner, I want to delete any attached photograph for a book of mine.:so owners can choose not to show what the book looks like anymore
 
     5. US 08.03.01  
+    As an owner or borrower, I want to view any attached photograph for a book.:so users can see what the book looks like
 
     6. US 09.01.01  
+    As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.:so owners can communicate to borrowers about where to retrieve the book
 
     7. US 09.02.01  
+    As a borrower, I want to view the geo location of where to receive a book I will be borrowing.:so borrowers can know where to retrieve the book they will be borrowing
 
 Before March 22nd  
 
     1. US 01.05.01  
+    As an owner, I want to view a list of all my books, filtered by status. :same as above
 
-    2. US 02.02.01  
+    2. US 02.02.01  -- moved to part 4 anjesh/sdj
+    As an owner or borrower, I want to edit the contact information in my profile.:so users can communicate how to contact them
 
     3. US 02.03.01  
-
+    As an owner or borrower, I want to retrieve and show the profile of a presented username. :so owner and borrower can view contacts of each other
     4. US 04.02.01  
+    As a borrower, I want to view a list of books I have requested, each book with its description, and owner username. :allows borrower to check requests already made
 
     5. US 04.03.01  
+    As an owner, I want to be notified of a request. :owner knows if borrower wants book in a timely manner
 
     6. US 05.02.01  
+    As an owner, I want to decline a request on one of my books. :tells borrower to look elsewhere
 
     7. US 05.03.01  
+    As a borrower, I want to be notified of an accepted request. :borrower knows they can borrow book
 
 Before March 28th  
 
