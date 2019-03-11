@@ -45,7 +45,7 @@ Before March 8th
     2. US 02.02.01  anjesh/sdj DONE
     As an owner or borrower, I want to edit the contact information in my profile.:so users can communicate how to contact them
 
-    3. US 02.03.01 someone(need to update) DONE
+    3. US 02.03.01 sjodin DONE
     As an owner or borrower, I want to retrieve and show the profile of a presented username. :so owner and borrower can view contacts of each other
 
     4. US 04.02.01  jds1 DONE
