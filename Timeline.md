@@ -24,7 +24,7 @@ Before March 2nd
     2. US 01.04.01  everyone
     As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
 
-    3. US 01.06.01  anjesh
+    3. US 01.06.01  anjesh/tpham3
     As an owner, I want to view and edit a book description in my books. :so owners can communicate what kind of book they have
 
     4. US 01.07.01  anjesh
