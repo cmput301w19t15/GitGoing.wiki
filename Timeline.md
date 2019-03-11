@@ -81,13 +81,13 @@ Before March 16th
     2. US 01.02.01  
     As an owner, I want the book description by scanning it off the book (at least the ISBN). :for ease of adding
 
-    3. US 08.01.01  
+    3. US 08.01.01  -- moved to part 4 - ydong
     As an owner, I want to optionally attach a photograph to a book of mine.:so owners can choose to show what their books look like
 
     4. US 08.02.01  
     As an owner, I want to delete any attached photograph for a book of mine.:so owners can choose not to show what the book looks like anymore
 
-    5. US 08.03.01  
+    5. US 08.03.01  -- moved to part 4 - everyone
     As an owner or borrower, I want to view any attached photograph for a book.:so users can see what the book looks like
 
     6. US 09.01.01  
@@ -104,9 +104,10 @@ Before March 22nd
     2. US 02.02.01  -- moved to part 4 anjesh/sdj
     As an owner or borrower, I want to edit the contact information in my profile.:so users can communicate how to contact them
 
-    3. US 02.03.01  
+    3. US 02.03.01  -- moved to part 4 - someone(need to update)
     As an owner or borrower, I want to retrieve and show the profile of a presented username. :so owner and borrower can view contacts of each other
-    4. US 04.02.01  
+
+    4. US 04.02.01  -- moved to part 4 - jds1
     As a borrower, I want to view a list of books I have requested, each book with its description, and owner username. :allows borrower to check requests already made
 
     5. US 04.03.01  
