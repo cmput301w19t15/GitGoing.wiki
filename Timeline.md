@@ -119,19 +119,26 @@ Before March 22nd
 
 Before March 28th  
 
-    1. US 10.01.01   
+    1. US 10.01.01
+    As a borrower, I want to rate other users on their lending
        
     2. US 10.02.01     
- 
+    As a borrower, I want to view current ratings on lenders
+
     3. US 10.03.01       
-   
+    As a borrower, I want to be able to rate books on their condition
+
     4. US 10.04.01         
- 
+    As a borrower, I want to view current ratings on books 
+
     5. US 10.05.01        
- 
+    As a user, I want to view my own rating 
+
     6. US 10.06.01  
-      
+    As a lender, I want to rate other users on their borrowing
+
     7. US 10.07.01  
+    As a lender, I want to view current ratings on borrowing
 
 Before April 1st
 
