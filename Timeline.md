@@ -78,22 +78,19 @@ Before March 16th
     1. US 01.02.01     
     As an owner, I want the book description by scanning it off the book (at least the ISBN). :for ease of adding
 
-    2. US 01.02.01  
-    As an owner, I want the book description by scanning it off the book (at least the ISBN). :for ease of adding
-
-    3. US 08.02.01  
+    2. US 08.02.01  
     As an owner, I want to delete any attached photograph for a book of mine.:so owners can choose not to show what the book looks like anymore
 
-    4. US 09.01.01  
+    3. US 09.01.01  
     As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.:so owners can communicate to borrowers about where to retrieve the book
 
-    5. US 09.02.01  
+    4. US 09.02.01  
     As a borrower, I want to view the geo location of where to receive a book I will be borrowing.:so borrowers can know where to retrieve the book they will be borrowing
 
-    6. US 07.01.01  -- moved to part 5
+    5. US 07.01.01  -- moved to part 5
     As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
 
-    7. US 07.02.01  -- moved to part 5
+    6. US 07.02.01  -- moved to part 5
     As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
 	
 Before March 22nd  
