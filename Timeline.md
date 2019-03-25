@@ -73,10 +73,10 @@ The first week has the most new technologies introduced (scanning, maps, picture
 
 Before March 16th   
 
-    1. US 01.02.01     
+    1. US 01.02.01     Done - Anjesh
     As an owner, I want the book description by scanning it off the book (at least the ISBN). :for ease of adding
 
-    2. US 08.02.01  
+    2. US 08.02.01  Done - Anjesh
     As an owner, I want to delete any attached photograph for a book of mine.:so owners can choose not to show what the book looks like anymore
 
     3. US 09.01.01  
