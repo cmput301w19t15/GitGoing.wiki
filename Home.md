@@ -8,4 +8,5 @@
 - [Timeline](./Timeline)
 - [UML Diagram](./UML-Diagram)
 - [ReUse Statements](./ReUse-Statements)
+- [Bugs and Currently Working on](./Bugs-and-current-working)
 
