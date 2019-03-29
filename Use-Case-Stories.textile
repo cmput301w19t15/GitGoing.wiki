@@ -125,6 +125,12 @@ As a lender, I want to rate other users on their borrowing
 US 10.07.01		R 2				PP5
 As a lender, I want to view current ratings on borrowing
 	:so lenders can know which borrowers are to be trusted 
+US 10.08.01             R 2                            PP5
+As a borrower, I want to add books that are currently being borrowed to a watchlist
+        :so lenders can keep track of books they want but can't currently accept
+US 10.08.02             R 2                            PP5
+As a borrower, I want to be notified when a book on my watchlist is available
+       :so lenders will know when the book they want is available
 
 *Notes:*
 52 project points for part 4 	52 project points for part 5
