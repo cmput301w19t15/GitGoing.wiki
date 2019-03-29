@@ -120,7 +120,7 @@ Before March 22nd
 Before March 28th  
 
     1. US 10.01.01 tpham3/eisha
-    As a borrower, I want to rate other users on their lending
+    As a borrower, I want to rate other users on their lending (rating transaction)
        
     2. US 10.02.01  tpham3/eisha
     As a borrower, I want to view current ratings on lenders
@@ -135,7 +135,7 @@ Before March 28th
     As a user, I want to view my own rating 
 
     6. US 10.06.01  tpham3/eisha
-    As a lender, I want to rate other users on their borrowing
+    As a lender, I want to leave a comment with my rating
 
     7. US 10.07.01  tpham3/eisha
     As a lender, I want to view current ratings on borrowing
