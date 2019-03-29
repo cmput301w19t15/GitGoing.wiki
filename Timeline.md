@@ -73,16 +73,16 @@ The first week has the most new technologies introduced (scanning, maps, picture
 
 Before March 16th   
 
-    1. US 01.02.01     Done - Anjesh
+    1. US 01.02.01 ydong/anjesh DONE
     As an owner, I want the book description by scanning it off the book (at least the ISBN). :for ease of adding
 
-    2. US 08.02.01  Done - Anjesh
+    2. US 08.02.01  DONE
     As an owner, I want to delete any attached photograph for a book of mine.:so owners can choose not to show what the book looks like anymore
 
-    3. US 09.01.01  
+    3. US 09.01.01  DONE
     As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.:so owners can communicate to borrowers about where to retrieve the book
 
-    4. US 09.02.01  
+    4. US 09.02.01  DONE
     As a borrower, I want to view the geo location of where to receive a book I will be borrowing.:so borrowers can know where to retrieve the book they will be borrowing
 
     5. US 07.01.01  -- moved to part 5
@@ -119,26 +119,32 @@ Before March 22nd
 
 Before March 28th  
 
-    1. US 10.01.01
+    1. US 10.01.01 tpham3/eisha
     As a borrower, I want to rate other users on their lending
        
-    2. US 10.02.01     
+    2. US 10.02.01  tpham3/eisha
     As a borrower, I want to view current ratings on lenders
 
-    3. US 10.03.01       
+    3. US 10.03.01  tpham3/eisha
     As a borrower, I want to be able to rate books on their condition
 
-    4. US 10.04.01         
+    4. US 10.04.01  tpham3/eisha
     As a borrower, I want to view current ratings on books 
 
-    5. US 10.05.01        
+    5. US 10.05.01  tpham3/eisha
     As a user, I want to view my own rating 
 
-    6. US 10.06.01  
+    6. US 10.06.01  tpham3/eisha
     As a lender, I want to rate other users on their borrowing
 
-    7. US 10.07.01  
+    7. US 10.07.01  tpham3/eisha
     As a lender, I want to view current ratings on borrowing
+
+    8. US 10.08.01 tpham3/eisha
+    As a borrower, I want to add books that are currently being borrowed to a watchlist
+
+    9. US 10.08.02 tpham3/eisha
+    As a borrower, I want to be notified when a book on my watchlist is available
 
 Before April 1st
 
