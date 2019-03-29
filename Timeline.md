@@ -102,7 +102,7 @@ Before March 22nd
     3. US 05.02.01 jds1/eisha
     As an owner, I want to decline a request on one of my books. :tells borrower to look elsewhere
 
-    4. US 05.03.01  eisha/tpham3
+    4. US 05.03.01  eisha/tpham3/jds1
     As a borrower, I want to be notified of an accepted request. :borrower knows they can borrow book
 	
     5. US 04.04.01  -- moved to part 5 
@@ -114,7 +114,7 @@ Before March 22nd
     7. US 06.01.01  -- moved to part 5 ydong/jds1/anjesh
     As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
 
-    8. US 06.03.01  eisha/anjesh -- moved to part 5 
+    8. US 06.03.01  eisha/anjesh/jds1 -- moved to part 5 
     As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.
 
 Before March 28th  
