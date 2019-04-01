@@ -85,68 +85,69 @@ Before March 16th
     4. US 09.02.01 ydong DONE
     As a borrower, I want to view the geo location of where to receive a book I will be borrowing.:so borrowers can know where to retrieve the book they will be borrowing
 
-    5. US 07.01.01  -- moved to part 5 ydong/jds1/anjesh
+    5. US 07.01.01  -- moved to part 5 ydong/jds1/anjesh DONE
     As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
 
-    6. US 07.02.01  -- moved to part 5 ydong/jds1/anjesh
+    6. US 07.02.01  -- moved to part 5 ydong/jds1/anjesh DONE
     As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
 	
 Before March 22nd  
 
-    1. US 01.05.01 eisha/sjodin
+    1. US 01.05.01 eisha/sjodin DONE
     As an owner, I want to view a list of all my books, filtered by status. :same as above
 
-    2. US 04.03.01 eisha
+    2. US 04.03.01 eisha DONE
     As an owner, I want to be notified of a request. :owner knows if borrower wants book in a timely manner
 
-    3. US 05.02.01 jds1/eisha
+    3. US 05.02.01 jds1/eisha DONE
     As an owner, I want to decline a request on one of my books. :tells borrower to look elsewhere
 
-    4. US 05.03.01  eisha/tpham3/jds1
+    4. US 05.03.01  eisha/tpham3/jds1 DONE
     As a borrower, I want to be notified of an accepted request. :borrower knows they can borrow book
 	
-    5. US 04.04.01  -- moved to part 5 eisha
+    5. US 04.04.01  -- moved to part 5 eisha DONE
     As an owner, I want to view all the requests on one of my books. 
 
-    6. US 05.01.01  -- moved to part 5 jds1
+    6. US 05.01.01  -- moved to part 5 jds1 DONE
     As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
 	
-    7. US 06.01.01  -- moved to part 5 ydong/jds1/anjesh
+    7. US 06.01.01  -- moved to part 5 ydong/jds1/anjesh DONE
     As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
 
-    8. US 06.03.01  sjodin -- moved to part 5 
+    8. US 06.03.01  sjodin -- moved to part 5 DONE
     As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.
 
 Before March 28th  
 
-    1. US 10.01.01 tpham3/eisha
-    As a borrower, I want to rate other users on their lending (rating transaction)
-       
-    2. US 10.02.01  tpham3/eisha
-    As a borrower, I want to view current ratings on lenders
-
-    3. US 10.03.01  tpham3/eisha
-    As a borrower, I want to be able to rate books on their condition
-
-    4. US 10.04.01  tpham3/eisha
-    As a borrower, I want to view current ratings on books 
-
-    5. US 10.05.01  tpham3/eisha
-    As a user, I want to view my own rating 
-
-    6. US 10.06.01  tpham3/eisha
-    As a lender, I want to leave a comment with my rating
-
-    7. US 10.07.01  tpham3/eisha
-    As a lender, I want to view current ratings on borrowing
-
-    8. US 10.08.01 tpham3/eisha
+    8. US 10.08.01 tpham3/eisha DONE
     As a borrower, I want to add books that are currently being borrowed to a watchlist
 
-    9. US 10.08.02 tpham3/eisha
+    9. US 10.08.02 tpham3/eisha DONE
     As a borrower, I want to be notified when a book on my watchlist is available
 
 Before April 1st
 
 Integrate all use cases together (Most should already be put together) and test the final product to make sure there is no conflicts. Every Use case should be done before this stage. App should be polished as it is developed at this stage but any further polishing can be done here if time allows.
   
+For Part 6:
+
+ 1. US 10.01.01 tpham3/eisha IMPLEMENTED BUT NOT COMPLETE
+    As a borrower, I want to rate other users on their lending (rating transaction)
+       
+    2. US 10.02.01  tpham3/eisha IMPLEMENTED BUT NOT COMPLETE
+    As a borrower, I want to view current ratings on lenders
+
+    3. US 10.03.01  tpham3/eisha IMPLEMENTED BUT NOT COMPLETE
+    As a borrower, I want to be able to rate books on their condition
+
+    4. US 10.04.01  tpham3/eisha IMPLEMENTED BUT NOT COMPLETE
+    As a borrower, I want to view current ratings on books 
+
+    5. US 10.05.01  tpham3/eisha IMPLEMENTED BUT NOT COMPLETE
+    As a user, I want to view my own rating 
+
+    6. US 10.06.01  tpham3/eisha IMPLEMENTED BUT NOT COMPLETE
+    As a lender, I want to leave a comment with my rating
+
+    7. US 10.07.01  tpham3/eisha IMPLEMENTED BUT NOT COMPLETE
+    As a lender, I want to view current ratings on borrowing
