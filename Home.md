@@ -1,5 +1,5 @@
 - [Glossary](./Glossary)
-- Promotional Video (./Promotional-Video)
+- [Promotional Video] (./Promotional-Video)
 - [Use Case Stories](./Use-Case-Stories)
 - [UI Mock-ups](./UI-Mock-Ups)
 - [Storyboard](./Story-Board)
