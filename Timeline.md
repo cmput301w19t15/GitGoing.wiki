@@ -122,9 +122,6 @@ Before March 28th
     8. US 10.08.01 tpham3/eisha DONE
     As a borrower, I want to add books that are currently being borrowed to a watchlist
 
-    9. US 10.08.02 tpham3/eisha DONE
-    As a borrower, I want to be notified when a book on my watchlist is available
-
 Before April 1st
 
 Integrate all use cases together (Most should already be put together) and test the final product to make sure there is no conflicts. Every Use case should be done before this stage. App should be polished as it is developed at this stage but any further polishing can be done here if time allows.
@@ -151,3 +148,6 @@ For Part 6:
 
     7. US 10.07.01  tpham3/eisha IMPLEMENTED BUT NOT COMPLETE
     As a lender, I want to view current ratings on borrowing
+
+    9. US 10.08.02 tpham3/eisha NOT COMPLETE
+    As a borrower, I want to be notified when a book on my watchlist is available
